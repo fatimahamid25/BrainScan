@@ -6,3 +6,5 @@ brain_tumor_cnn.keras
 predictions.db
 .streamlit/secrets.toml
 "@ | Set-Content .gitignore
+# Trained model (too large for regular GitHub upload)
+brain_tumor_cnn.keras
