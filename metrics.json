@@ -1,0 +1,11 @@
+{
+    "model": "Original CNN",
+    "test_accuracy": 0.8675000071525574,
+    "test_loss": 1.0414955615997314,
+    "classes": [
+        "glioma",
+        "meningioma",
+        "notumor",
+        "pituitary"
+    ]
+}
